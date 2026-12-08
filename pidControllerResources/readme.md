@@ -24,3 +24,5 @@ Click the video below to be taken to a video overview of this laboratory.
        * [Gerber Files](./manufacture/pidControlRev8Gerber)
        * [Bill of Materials](./manufacture/pidControllerMaster_BOM.xlsx)
        * [Centroid File](./manufacture/pidController_Centroid.xlsx)
+
+All this material is avaible under CC BY-NC-SA 4.0
