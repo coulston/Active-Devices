@@ -10,14 +10,13 @@ The PID Controller board is designed as a practical laboratory experience for st
   * Compute gain and phase margin of a plant by building its Nyquist plot
 * Hands on tuning of a PID controller.
 
-[![Video Title](https://img.youtube.com/vi/VIDEO_ID/FTzU5PzbESU.jpg)](https://www.youtube.com/watch?v=FTzU5PzbESU)
+Click the video below to be taken to a video overview of this laboratory.
+
+[![Video Title](https://img.youtube.com/vi/FTzU5PzbESU/0.jpg)](https://www.youtube.com/watch?v=FTzU5PzbESU)
 
 
 # Documentation
 * [PID Laboratory](../Labs/lab50%20pidController/pidControllerLab.pdf)
-* Videos
-    * Overview
-    * Characterizing the plant
 * Hardware
     * PID Controller [Schematic](./pidControllerRev8schematic.pdf) and [Layout](./pidControllerRev8layout.pdf)
     * Source files to build your own
@@ -25,7 +24,3 @@ The PID Controller board is designed as a practical laboratory experience for st
        * [Gerber Files](./manufacture/pidControlRev8Gerber)
        * [Bill of Materials](./manufacture/pidControllerMaster_BOM.xlsx)
        * [Centroid File](./manufacture/pidController_Centroid.xlsx)
-
-# Respository Contents
-
-
